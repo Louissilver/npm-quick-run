@@ -1,0 +1,9 @@
+.git
+.github
+node_modules
+src
+*.log
+.vscode
+tsconfig.json
+webpack.config.js
+.eslint*

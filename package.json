@@ -1,0 +1,62 @@
+{
+  "name": "npm-quick-run",
+  "displayName": "NPM Quick Run",
+  "description": "Execute npm scripts directly from the VSCode Explorer sidebar - faster than npm run!",
+  "version": "0.0.1",
+  "publisher": "your-publisher",
+  "engines": {
+    "vscode": "^1.74.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "icon": "assets/sprite-0001.jpeg",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-publisher/npm-quick-run"
+  },
+  "bugs": {
+    "url": "https://github.com/your-publisher/npm-quick-run/issues"
+  },
+  "homepage": {
+    "url": "https://github.com/your-publisher/npm-quick-run#readme"
+  },
+  "activationEvents": [
+    "onView:npmCommands"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "npmCommandRunner.executeScript",
+        "title": "Executar Script NPM",
+        "category": "NPM"
+      }
+    ],
+    "views": {
+      "explorer": [
+        {
+          "id": "npmCommands",
+          "name": "NPM Commands",
+          "order": 10
+        }
+      ]
+    }
+  },
+  "scripts": {
+    "compile": "webpack --config webpack.config.js",
+    "watch": "webpack --config webpack.config.js --watch",
+    "package": "npx @vscode/vsce package",
+    "npm:install-dep": "npm install --save-dev @types/vscode @types/node"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/vscode": "^1.74.0",
+    "@vscode/vsce": "^3.9.2",
+    "ts-loader": "^9.6.2",
+    "typescript": "^5.0.0",
+    "webpack": "^5.75.0",
+    "webpack-cli": "^5.0.0"
+  }
+}
