@@ -14,13 +14,13 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/louissilver777/npm-quick-run"
+    "url": "https://github.com/Louissilver/npm-quick-run.git"
   },
   "bugs": {
-    "url": "https://github.com/louissilver777/npm-quick-run/issues"
+    "url": "https://github.com/Louissilver/npm-quick-run/issues"
   },
   "homepage": {
-    "url": "https://github.com/louissilver777/npm-quick-run#readme"
+    "url": "https://github.com/Louissilver/npm-quick-run#readme"
   },
   "activationEvents": [
     "onView:npmCommands"

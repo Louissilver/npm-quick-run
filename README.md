@@ -1,18 +1,16 @@
 # NPM Quick Run
 
-Execute npm scripts directly from the VSCode Explorer sidebar - faster than npm run!
-
-![Logo](./assets/logo.jpg)
+[![Logo](https://raw.githubusercontent.com/Louissilver/npm-quick-run/main/assets/logo.jpg)](https://github.com/Louissilver/npm-quick-run)
 
 ## Features
 
 - **Direct access to npm scripts**: All scripts from `package.json` are listed automatically in the "NPM Quick Run" tab in the Explorer
-- **Double-click execution**: Click any command to open a new terminal and execute it
-- **Clean display**: Only shows the script name (without "npm run")
+- - **Double-click execution**: Click any command to open a new terminal and execute it
+- - **Clean display**: Only shows the script name (without "npm run")
 
 ## Usage
 
-<img src="./assets/example.png" alt="NPM Quick Run in action" width="600"/>
+[![Demo](https://raw.githubusercontent.com/Louissilver/npm-quick-run/main/assets/example.png)](https://github.com/Louissilver/npm-quick-run)
 
 1. Open a project with scripts in `package.json`
 2. Click the "NPM Quick Run" tab in the Explorer sidebar
