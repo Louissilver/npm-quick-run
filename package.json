@@ -2,7 +2,7 @@
   "name": "npm-quick-run",
   "displayName": "NPM Quick Run",
   "description": "Execute npm scripts directly from the VSCode Explorer sidebar - faster than npm run!",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "publisher": "louissilver777",
   "engines": {
     "vscode": "^1.74.0"
