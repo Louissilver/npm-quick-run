@@ -3,7 +3,7 @@
   "displayName": "NPM Quick Run",
   "description": "Execute npm scripts directly from the VSCode Explorer sidebar - faster than npm run!",
   "version": "0.0.1",
-  "publisher": "your-publisher",
+  "publisher": "louissilver777",
   "engines": {
     "vscode": "^1.74.0"
   },
@@ -14,13 +14,13 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/your-publisher/npm-quick-run"
+    "url": "https://github.com/louissilver777/npm-quick-run"
   },
   "bugs": {
-    "url": "https://github.com/your-publisher/npm-quick-run/issues"
+    "url": "https://github.com/louissilver777/npm-quick-run/issues"
   },
   "homepage": {
-    "url": "https://github.com/your-publisher/npm-quick-run#readme"
+    "url": "https://github.com/louissilver777/npm-quick-run#readme"
   },
   "activationEvents": [
     "onView:npmCommands"
