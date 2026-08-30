@@ -2,7 +2,7 @@
 
 Execute npm scripts directly from the VSCode Explorer sidebar - faster than npm run!
 
-![Logo](./assets/sprite-0001.jpeg)
+![Logo](./assets/logo.jpg)
 
 ## Features
 
@@ -11,6 +11,8 @@ Execute npm scripts directly from the VSCode Explorer sidebar - faster than npm 
 - **Clean display**: Only shows the script name (without "npm run")
 
 ## Usage
+
+<img src="./assets/example.png" alt="NPM Quick Run in action" width="600"/>
 
 1. Open a project with scripts in `package.json`
 2. Click the "NPM Quick Run" tab in the Explorer sidebar
